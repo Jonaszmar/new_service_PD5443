@@ -1,0 +1,4 @@
+Ankieta:
+1. Czy korzystałeś z telekonsultacji?
+2. Obawy?
+3. Preferencje?
