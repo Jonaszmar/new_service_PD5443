@@ -1,0 +1,4 @@
+Potencjalne ryzyka:
+1. Brak stabilnego internetu
+2. Ograniczone badanie fizyczne
+3. Problemy z bezpieczeństwem danych
